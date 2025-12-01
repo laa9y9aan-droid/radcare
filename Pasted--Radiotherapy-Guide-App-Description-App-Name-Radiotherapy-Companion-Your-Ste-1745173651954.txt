@@ -1,0 +1,85 @@
+# **Radiotherapy Guide App Description**  
+
+## **App Name:**  
+**Radiotherapy Companion** – Your Step-by-Step Guide to Radiation Therapy  
+
+## **Languages Supported:**  
+- **Arabic** (العربية)  
+- **English**  
+
+## **App Overview:**  
+Radiotherapy Companion is a patient-friendly mobile application designed to guide cancer patients through their **radiation therapy journey**. The app provides **clear, step-by-step explanations** of each stage of radiotherapy, helping patients understand what to expect and how to manage side effects effectively.  
+
+### **Key Features:**  
+
+1. **Personalized Treatment Guide**  
+   - Patients **select the treated area** (e.g., head & neck, breast, prostate, lung, etc.).  
+   - The app displays **tailored information** about their specific treatment process.  
+
+2. **Step-by-Step Radiotherapy Process**  
+   - The app breaks down radiotherapy into **5 key stages**, explaining each in detail:  
+
+   ### **1. Simulation (التصوير والتخطيط المبدئي)**  
+   - What happens?  
+     - CT/MRI scans to map the treatment area.  
+     - Markings or tiny tattoos for alignment.  
+   - How to prepare?  
+     - Wear comfortable clothing.  
+     - Stay still during imaging.  
+   - Possible side effects & how to manage them:  
+     - Skin irritation from markings (use gentle skincare).  
+
+   ### **2. Planning (التخطيط للعلاج)**  
+   - What happens?  
+     - Radiation oncologists and physicists design a precise treatment plan.  
+     - May take a few days to finalize.  
+   - What should the patient do?  
+     - Wait for the medical team’s confirmation.  
+     - Ask questions if unsure about the process.  
+
+   ### **3. Treatment Delivery (جلسات العلاج الإشعاعي)**  
+   - What happens?  
+     - Daily (or weekly) sessions, usually **5-10 minutes** each.  
+     - The machine delivers radiation while the patient stays still.  
+   - How to prepare?  
+     - Wear loose clothing.  
+     - Follow skin care instructions.  
+   - Common side effects & management:  
+     - Fatigue (rest, light exercise).  
+     - Skin redness (use prescribed creams, avoid sun).  
+
+   ### **4. Care During Treatment (الرعاية أثناء العلاج)**  
+   - Nutrition tips (foods to eat/avoid).  
+   - Skin care routines.  
+   - Managing side effects (nausea, mouth sores, etc.).  
+   - Emotional support resources.  
+
+   ### **5. Follow-Up (المتابعة بعد العلاج)**  
+   - What happens after treatment ends?  
+     - Regular check-ups to monitor recovery.  
+     - Possible long-term side effects & how to handle them.  
+
+3. **Side Effect Management Tips**  
+   - Lists common side effects based on the treated area.  
+   - Provides **home remedies & medical advice** for relief.  
+
+4. **Multilingual Support (English & Arabic)**  
+   - Patients can **switch languages** anytime.  
+   - Simple, easy-to-understand terms.  
+
+5. **Reminders & Notifications**  
+   - Session reminders.  
+   - Medication & skincare alerts.  
+
+6. **FAQ & Help Section**  
+   - Answers common patient concerns.  
+   - Contact options for medical support.  
+
+## **Target Users:**  
+- **Cancer patients** undergoing radiotherapy.  
+- **Caregivers & family members** who want to support patients.  
+
+## **Why This App?**  
+- **Reduces anxiety** by explaining the process clearly.  
+- **Improves treatment adherence** with reminders & tips.  
+- **Empowers patients** with knowledge about side effect management.  
